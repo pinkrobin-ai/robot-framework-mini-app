@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Odak Listesi</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="intro">
+        <p class="eyebrow">Robot Framework mini app</p>
+        <h1>Bugunun islerini sakin sakin toparla.</h1>
+        <p>Listeye bir is ekle, tamamladikca ritmini gor.</p>
+      </section>
+
+      <section class="panel" aria-label="Odak listesi">
+        <div class="summary">
+          <strong id="done-count">0</strong>
+          <span>tamamlandi</span>
+          <strong id="open-count">0</strong>
+          <span>acik is</span>
+        </div>
+
+        <form id="task-form" class="task-form">
+          <label for="task-title">Yeni is</label>
+          <div class="form-row">
+            <input id="task-title" name="title" placeholder="Orn. Robot testini calistir" autocomplete="off" />
+            <button type="submit">Ekle</button>
+          </div>
+        </form>
+
+        <ul id="task-list" class="task-list"></ul>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
